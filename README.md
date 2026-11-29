@@ -16,7 +16,7 @@ A **computer network** is a group of interconnected devices that communicate and
 
 ### 2. Why Do We Need Networks?
 
-| Purpose | Example |
+| Purpose | Example: |
 |---|---|
 | Communication | Email, messaging |
 | Resource sharing | Shared printers |
